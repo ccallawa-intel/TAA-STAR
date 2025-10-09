@@ -38,3 +38,5 @@ shaders/compile_manually.bat
 
 # Optional assets (cannot include those due to licensing)
 assets/optional
+
+build*
