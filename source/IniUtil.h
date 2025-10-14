@@ -2,6 +2,7 @@
 
 #include <mini/ini.h>
 #include <glm/glm.hpp>
+#include <glm/gtc/quaternion.hpp>
 
 // Warn: iniWriteString/iniReadString assumes there are no special characters like newlines in the string. And probably the length is limited too.
 //   use iniWriteText/iniReadText for general purpose strings (can be multiline)

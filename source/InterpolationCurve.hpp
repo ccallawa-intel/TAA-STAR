@@ -1,5 +1,7 @@
 #pragma once
 
+#include <glm/glm.hpp>
+#include <vector>
 
 enum class InterpolationCurveType {bezier_curve, quadratic_uniform_b_spline, cubic_uniform_b_spline, catmull_rom_spline};
 
